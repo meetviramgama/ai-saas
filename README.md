@@ -45,7 +45,7 @@ AI SaaS includes authentication, billing, AI chat, agents, content generation, a
 ## UI
 
 ### Login Screen
-<img width="1792" height="1064" alt="Login screen" src="https://github.com/user-attachments/assets/e963e840-3c4b-494d-961f-55b7652e85bb" />
+![Login screen](docs/screenshots/login.png)
 
 ### User
 <img width="1790" height="1111" alt="User view" src="https://github.com/user-attachments/assets/18e183f0-34bd-45a5-afb3-ad86e17b7e59" />
