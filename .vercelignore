@@ -1,0 +1,12 @@
+node_modules
+apps/web/node_modules
+apps/web/.next
+apps/web/.turbo
+apps/web/.env.local
+apps/api/.venv
+apps/api/__pycache__
+.turbo
+.next
+.env
+.env.local
+infrastructure
